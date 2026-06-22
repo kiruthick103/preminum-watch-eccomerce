@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ⌚ Chronolux — Premium Watch E-Commerce Landing Page
 
 A luxury watch e-commerce homepage built with **React 18** + **Tailwind CSS 3** + **Vite**.
@@ -71,3 +72,6 @@ npm run preview
 - **Typography**: Inter (sans) + Google Fonts
 - **Cards**: `#111118` with `border-white/5`
 - **All watch illustrations**: Pure inline SVG — no external images required
+=======
+# preminum-watch-eccomerce
+>>>>>>> dbb99564a424f96e799d2041a58e66df9b09ff02
